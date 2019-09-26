@@ -6,7 +6,7 @@ We love deliveries!
 # Deliveries
 ## How?
 1. In your main project repo, create a top-level directory called 'deliveries'
-1. For any delivery, simply create a markdown file in this directory, of the format:
+1. For any delivery, simply create a [markdown](https://stackedit.io/) file in this directory, of the format:
   * delivery_yyyy.mm.dd.nn.md (date, and a number (you might deliver several things on the same day)
   * e.g. delivery_2018.09.13.02.md
 1. Add a link to the thing you are delivering in the file
