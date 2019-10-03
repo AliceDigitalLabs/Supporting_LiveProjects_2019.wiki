@@ -40,7 +40,7 @@ Note: this task is dependent upon the PM producing the project google account.
 The Project  Manager must:
 1. set up a project GMail Account which will represent the Project's interests. Eg. 
 ```
-MMU_<teamname>_2018@gmail.com  ---->   MMU_TeamGreen_2018@gmail.com 
+MMU_<teamname>_<year>@gmail.com  ---->   MMU_TeamGreen_2031@gmail.com 
 ```  
 This is your Project Identity.
 
