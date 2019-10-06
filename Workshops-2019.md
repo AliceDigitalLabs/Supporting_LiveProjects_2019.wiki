@@ -2,7 +2,7 @@ Hey there, DigitalLabs teams!
 
 We run workshops, to help you get the skills you need to run your projects. 
 
-As you progress through your project, we'll make new workshops to help. 
+As you progress through your project, we'll ask you what you need, and make new workshops to help. 
 
 Pizza is a definite possibility.... Just saying, OK?
 
