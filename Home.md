@@ -5,8 +5,9 @@
 * If you need support go [[here|Support]]   
 * If you're making a delivery, go [[here|Making-a-delivery]] 
 * If you're after some example code go [here](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Example-Code)  
-* If you needs some help with GitHub, go [here](https://github.com/CMDT/GitAndGitHub)
-* If you need help with using Trello boards to help manage your team, go [[here|Using-Trello-For-Project-Requirements,-Design-and-Estimate]].  
+* If you need some help with GitHub, go [here](https://github.com/CMDT/GitAndGitHub)
+* If you need help with using Trello boards to help manage your team, go [[here|Using-Trello-For-Project-Requirements,-Design-and-Estimate]]. 
+* If you need a refresher on how we're managing this porject, take a look [here](https://github.com/CMDT/LiveProjectsTemplate/blob/master/documentation/your_project.md); 
 * If you need to understand Prof. Dev formal course assessment, take a look at the Unit Handbook, [here](https://moodle.mmu.ac.uk/mod/resource/view.php?id=1740885).
 
 ---------------------------------
