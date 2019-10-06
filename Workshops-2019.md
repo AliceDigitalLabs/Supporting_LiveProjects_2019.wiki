@@ -1,8 +1,11 @@
 Hey there, DigitalLabs teams!
 
-There are now just 11 weeks until your Live Project showcase event. That's not long.
+We run workshops, to help you get the skills you need to run your projects. 
 
-That's why we're putting on **Workshops!**
+As you progress through your project, we'll make new workshops to help. 
+
+Pizza is a definite possibility.... Just saying, OK?
+
 
 **Every Tuesday and Thursday evening**  
 **Every Wednesday Afternoon**  
