@@ -14,7 +14,7 @@
   
 # Latest
 
-(nothing yet!)
+[The Big Hello Workshop from DigitalLabs](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshops-2019)
 
 ------------
 
