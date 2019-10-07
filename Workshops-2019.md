@@ -4,6 +4,8 @@ We run workshops, to help you get the skills you need to run your projects.
 
 As you progress through your project, we'll ask you what you need, and make new workshops to help. 
 
+Alice will announce them by email, but you can also come to this page to get the latest.
+
 Pizza is a definite possibility.... Just saying, OK?
 
 
