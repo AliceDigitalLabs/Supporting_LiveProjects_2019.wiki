@@ -20,7 +20,9 @@ Each workshop has a main topic: we'll introduce it, point in the direction of th
 
 | Workshop                                         | What's in it? | Date     |
 | ------------------------------------------------ | ------------- | -------- |
+| Workshop: Ionic and Cordova Tools installation | How to set up your development environment for cross-platform mobile| Tues 5pm, 15 Oct, 19 |
 | Workshop: Hello From DigitalLabs             | Hello! Your Project, What to expect!  | Wed, 16 Oct, 19 |
+
 
 
 
