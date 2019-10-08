@@ -2,6 +2,7 @@
 
 * If you're setting up your team, go [[here|Setting-up-your-team]]
 * If you're requesting a meeting, go [[here|Meetings]]   
+* If you want to see the workshops we're running, go [[here|Workshops-2019]]
 * If you need support go [[here|Support]]   
 * If you're making a delivery, go [[here|Making-a-delivery]] 
 * If you're after some example code go [here](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Example-Code)  
