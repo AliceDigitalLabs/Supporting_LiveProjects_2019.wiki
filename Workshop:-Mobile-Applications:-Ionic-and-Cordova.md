@@ -1,6 +1,6 @@
 # 5pm to 8pm in [The Shed](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/The-Shed) Main Room
 
-(See the [schedule](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2019/wiki/Workshops-2019))
+(See the [schedule](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshops-2019))
 
 To get the best out of your team, everyone needs to know how the tools work. 
 In this workshop, we'll be taking you through the set-up of your own machine with the tools you need to develop your MOBILE project, using Ionic Framework V1.
