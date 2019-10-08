@@ -15,7 +15,10 @@
   
 # Latest
 
-[The Big Hello Workshop from DigitalLabs](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshops-2019)
+[Tues 15 Oct @ The Shed]()
+Workshop: Ionic and Cordova Tools installation	How to set up your development environment for cross-platform mobile	Tues 5pm, 15 Oct, 19
+
+[Wed 16 Oct @ The Shed: The Big Hello Workshop from DigitalLabs](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshops-2019)
 
 ------------
 
