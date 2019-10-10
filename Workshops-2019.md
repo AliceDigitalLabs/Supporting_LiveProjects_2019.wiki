@@ -8,10 +8,12 @@ Alice will announce them by email, but you can also come to this page to get the
 
 Pizza is a definite possibility.... Just saying, OK?
 
-
 **Every Tuesday and Thursday evening**  
-**Every Wednesday Afternoon**  
 **5pm until 8pm**  
+
+**Every Wednesday Afternoon**  
+**2pm until 5pm**
+
 **in the Shed.**   
 
 **Bring your laptop!**   
