@@ -32,7 +32,7 @@ Resources:
 [WildLogging](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Example-Code#wild-logging)   
 [Time Series Data Capture](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Example-Code#time-series-data-capture)
 
-## Start your Engines: Your first sprint
+### Start your Engines: Your first sprint
 
 You are starting this project cold. Your first task is to work out what your client wants and what the technologies you will be using are going to offer you. At the end of the sprint, you're going to make a delivery to your client. This will be your first go at showing your understanding. From there, you can discuss with your client in-depth about what your project's goals will be. This sprint is to prepare you for that negotiation.
 
