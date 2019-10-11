@@ -28,8 +28,8 @@ We use Trello, because it's the easiest way to collaborate on ideas.
 
 We'll explore a worked example, to get an idea of how trello can be used to map out a project's features, and to follow its execution through sprints, to an MVP.  
 
-Resources: 
-[WildLogging](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Example-Code#wild-logging) 
+Resources:   
+[WildLogging](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Example-Code#wild-logging)   
 [Time Series Data Capture](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Example-Code#time-series-data-capture)
 
 ## Start your Engines: Your first sprint
