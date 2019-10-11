@@ -23,7 +23,7 @@ Each workshop has a main topic: we'll introduce it, point in the direction of th
 | Workshop                                         | What's in it? | Date     |
 | ------------------------------------------------ | ------------- | -------- |
 | Workshop: Ionic and Cordova Tools installation | How to set up your development environment for cross-platform mobile. More [Here](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshop:-Mobile-Applications:-Ionic-and-Cordova)| Tues 5pm, 15 Oct, 19 |
-| Workshop: DigitalLabs: Big Hello!            | [Start your engines...](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshop:-DigitalLabs:-Big-Hello!)  | Wed, 16 Oct, 19 |
+| Workshop: DigitalLabs: Big Hello!            | A look at the plan, before we [Start your engines...](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshop:-DigitalLabs:-Big-Hello!)  | Wed, 16 Oct, 19 |
 
 
 
