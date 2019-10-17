@@ -319,10 +319,11 @@ The javascript part of our cross-platform application needs a whole load of depe
 1. Time to add native capability to the project. 
 1. At the Command Prompt, type:
    ```bash
-   ionic cordova platform add android
+   ionic cordova platform add android@6.3.0
    ```
 1. This will attempt to generate the underlying project code. 
 1. At this point, all should be OK, and the command should complete with a few warnings.
+1. The number after the @ is really important! It's the version of the builder framework, used to build the underlying Android project source code.
 
 #### Build
 
