@@ -116,6 +116,54 @@ If you don't:
 1. Check that you don't have a space between entries in in your PATH variable. Each entry should begin directly after the ';'
 1. Close the CMD window, and use a new one. CMD loads its environment variables at the start, and does not update them when you change them.
 
+
+### Gradle
+
+#### Installation
+1. Download the .zip from [here](https://gradle.org/next-steps/?version=5.6.2&format=bin).
+   * you can install, because we just installed Java8
+1. Extract the .zip
+1. Create the folder `c:\gradle`
+1. Move the top folder in the zip into this folder. 
+   * So you have, for example
+     ```bash
+     c:\gradle\gradle-5.6.2
+     ```
+1. Update your PATH to include the bin folder in that folder. 
+   * For example
+     ```bash
+     c:\gradle\gradle-5.6.2\bin
+     ```
+
+   
+#### Check
+Type the following into a command prompt:
+```bash
+gradle -version
+```
+
+You should get something like (this is from my older gradle 4.1 installation):
+```
+------------------------------------------------------------
+Gradle 4.1
+------------------------------------------------------------
+
+Build time:   2017-08-07 14:38:48 UTC
+Revision:     941559e020f6c357ebb08d5c67acdb858a3defc2
+
+Groovy:       2.4.11
+Ant:          Apache Ant(TM) version 1.9.6 compiled on June 29 2015
+JVM:          1.8.0_65 (Oracle Corporation 25.65-b01)
+OS:           Mac OS X 10.14.5 x86_64
+
+```
+
+If you don't:
+
+1. Check that you don't have a space between entries in in your PATH variable. Each entry should begin directly after the ';'
+1. Close the CMD window, and use a new one. CMD loads its environment variables at the start, and does not update them when you change them.
+
+
 ### Android Studio
 Google used to distribute its SDK tools independently of the IDE. But now it doesn't. Now you have to have all of it.
 #### Installation
