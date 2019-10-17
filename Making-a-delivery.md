@@ -14,7 +14,7 @@ We love deliveries!
 1. Make sure Alice has access to what you are delivering!
 1. Contact DigitalLabs via [Alice](mailto:alicedigitallabs@gmail.com), using your [[project's gmail account|Setting-up-your-team]].  
   * In the subject area, write a title beginning with 'Delivery'
-1. Put a link to the delivery file in the email! Easy!
+  * Put a link to the delivery file in the email! Easy!
 
 ## What?
 You can deliver many things to your client, in many different ways:
