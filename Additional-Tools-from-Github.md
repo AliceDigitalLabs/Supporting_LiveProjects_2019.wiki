@@ -22,13 +22,14 @@ pip 18.1 from c:\python36\lib\site-packages\pip (python 3.6)
 
 ## Evolus Pencil
 
-**STOP PRESS** please note: Please make sure you install version 3.0.4:
-Good News! Evolus Pencil is being actively developed! Bad news! Their current release (3.1.0) does not allow the installation of the export tool we use [Evolus Pencil Pretotype Plugin](https://rudylattae.github.io/evoluspencil-pretotype-template/). Use 3.0.4.
+**STOP PRESS** please note: Please make sure you install version [3.0.4](https://github.com/evolus/pencil/releases/tag/v3.0.4):  
+Good News! Evolus Pencil is being actively developed! Bad news! Their current release (3.1.0) does not allow the installation of the export tool we use [Evolus Pencil Pretotype Plugin](https://rudylattae.github.io/evoluspencil-pretotype-template/). Use [3.0.4](https://github.com/evolus/pencil/releases/tag/v3.0.4).
 
 Evolus Pencil is a prototyping and wireframing tool, which is ridiculously easy to use, and which exports your wireframes to html - so you can show them off, on GitHub Pages. It's simpler to master than AxureRP, and gives you results in half the time. 
 ### Building Evolus Pencil from source
 
-1. Using GitHub desktop, clone the [Pencil repo](https://github.com/evolus/pencil) to your H:\ drive.
+1. ~Using GitHub desktop, clone the [Pencil repo](https://github.com/evolus/pencil) to your H:\ drive.~
+1. Download the source code from [3.0.4](https://github.com/evolus/pencil/releases/tag/v3.0.4) to your H:\ drive.
 1. In a cmd.exe (Command Prompt) window, go to the directory you cloned to.
 1. Type the command `npm install`. This will cause the Node Package Manager to download all the project dependencies listed in its `package.json` file.
 1. This should complete without errors (some warnings are OK)
