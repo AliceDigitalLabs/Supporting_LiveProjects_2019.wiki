@@ -37,13 +37,14 @@ Evolus Pencil is a prototyping and wireframing tool, which is ridiculously easy 
 1. Evolus Pencil should start, just as if you had installed it.
 
 ### Installing Stencils for Android Lollipop
-Make sure you install the Lollipop Stencils from [here](https://github.com/nathanielw/Android-Lollipop-Pencil-Stencils).
+Make sure you install the Lollipop Stencils (a set of UI components you can use in your mock-up)  from [here](https://github.com/nathanielw/Android-Lollipop-Pencil-Stencils).
 
 1. Download the stencils
 1. Start Pencil
 1. Go to Tools > Manage Collections.
 1. Click on 'Install from File ...' 
-1. Your stencils are available as 'Android Lollipop'
+1. Nominate the downloaded stencil file.
+1. That's it! Your stencils are available in the 'Android Lollipop' collection.
 
 ### Exporting as a webpage
 Once you've installed Pencil, don't forget to add the [Evolus Pencil Pretotype Plugin](https://rudylattae.github.io/evoluspencil-pretotype-template/). 
