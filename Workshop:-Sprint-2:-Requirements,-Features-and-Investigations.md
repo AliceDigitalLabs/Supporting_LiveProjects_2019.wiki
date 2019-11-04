@@ -14,7 +14,7 @@ Resources: [your_project.md](https://github.com/CMDT/LiveProjectsTemplate/blob/m
 
 Here's the plan:
 
-1. The Process - we're going to formalise our basic requirements we agreed on in Sprint 1, to define features: 
+### The Process: formalise our basic requirements we agreed on in Sprint 1, to define features 
  * if you didn't manage to define your basic requirements in Sprint 1, don't worry; you can use this to catch-up.
  * use basic tools to sketch out your approach to requirements
  * define the stakeholders
@@ -24,7 +24,7 @@ Here's the plan:
  * refine features, using the user stories
  * estimate the amount of effort allocated to each feature
  * delivery
-2. The Tools - we're going to show you how we use the most basic tools to focus on the job in hand: 
+### The Tools - how we use the most basic tools to focus on the job in hand 
  * whiteboarding 
  * sketching with actual paper
  * using Trello to quickly write user stories
@@ -32,6 +32,7 @@ Here's the plan:
  * using Evolus Pencil to refine your sketches
  * using Evolus Pencil to create interactive illustrations 
  * using GitHub pages to publish your illustrations
-3. Define the delivery for Sprint 2
- * what to deliver!
+### The Delivery
+ * what to deliver at the end of Sprint 2
+ * the benefits
 
