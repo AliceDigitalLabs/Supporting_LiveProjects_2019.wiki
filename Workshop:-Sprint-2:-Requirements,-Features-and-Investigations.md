@@ -25,13 +25,13 @@ Here's the plan:
  * estimate the amount of effort allocated to each feature
  * delivery
 ### The Tools - how we use the most basic tools to focus on the job in hand 
- * whiteboarding - with Trello support 
- * sketching with actual paper - with Trello support
- * using Trello to quickly write user stories
- * using the budget to help shape your expectations
- * using Evolus Pencil to refine your sketches
- * using Evolus Pencil to create interactive illustrations 
- * using GitHub pages to publish your illustrations
+ * whiteboarding - brainstorm, draw, record
+ * sketching with actual paper - outline features as they will be used
+ * use Trello for user stories - define goals for your stakeholders to use the features
+ * use the budget to shape expectations - always have in mind the resources available
+ * use Evolus Pencil to refine - illustrate user stories realistically
+ * use Evolus Pencil to present - let your team understand what will be implemented 
+ * use GitHub pages to publish your presentation
 ### The Delivery
  * what to deliver at the end of Sprint 2
  * the benefits
