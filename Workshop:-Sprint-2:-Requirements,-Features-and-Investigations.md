@@ -10,7 +10,10 @@
 
 This workshop will build on the [Big Hello](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshop:-DigitalLabs:-Big-Hello!), to help you define the set of features you will be working on. 
 
-Resources: [your_project.md](https://github.com/CMDT/LiveProjectsTemplate/blob/master/documentation/your_project.md#requirements-2)
+Resources: 
+* [your_project.md](https://github.com/CMDT/LiveProjectsTemplate/blob/master/documentation/your_project.md#requirements-2)
+* [Wild Logging](https://github.com/aliceliveprojects/WildLoggingDBParent)
+* [User Story Example: Alice Creates a Template](https://github.com/CMDT/LiveProjectsTemplate/tree/master/documentation/wireframes/evolus_pencil/alice_template)
 
 Here's the plan:
 
