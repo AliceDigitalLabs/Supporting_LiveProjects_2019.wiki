@@ -14,6 +14,7 @@ Resources:
 * [your_project.md](https://github.com/CMDT/LiveProjectsTemplate/blob/master/documentation/your_project.md#requirements-2)
 * [Wild Logging](https://github.com/aliceliveprojects/WildLoggingDBParent)
 * [User Story Example: Alice Creates a Template](https://github.com/CMDT/LiveProjectsTemplate/tree/master/documentation/wireframes/evolus_pencil/alice_template)
+* [User Story Example: Alice Creates a Template (Deployment)](https://alicedigitallabs.github.io/LiveProjectsTemplate/)
 
 Here's the plan:
 
