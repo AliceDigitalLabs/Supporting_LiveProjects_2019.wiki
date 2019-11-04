@@ -29,6 +29,7 @@ Here's the plan:
  * sketching with actual paper - outline features as they will be used
  * use Trello for user stories - define goals for your stakeholders to use the features
  * use the budget to shape expectations - always have in mind the resources available
+ * use investigations to inform your decisions - prove your understanding and deal with unknowns
  * use Evolus Pencil to refine - illustrate user stories realistically
  * use Evolus Pencil to present - let your team understand what will be implemented 
  * use GitHub pages to publish your presentation
