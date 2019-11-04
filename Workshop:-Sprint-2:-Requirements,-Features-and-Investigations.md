@@ -25,8 +25,8 @@ Here's the plan:
  * estimate the amount of effort allocated to each feature
  * delivery
 ### The Tools - how we use the most basic tools to focus on the job in hand 
- * whiteboarding 
- * sketching with actual paper
+ * whiteboarding - with Trello support 
+ * sketching with actual paper - with Trello support
  * using Trello to quickly write user stories
  * using the budget to help shape your expectations
  * using Evolus Pencil to refine your sketches
