@@ -14,7 +14,7 @@ Resources: [your_project.md](https://github.com/CMDT/LiveProjectsTemplate/blob/m
 
 Here's the plan:
 
-### The Process: formalise our basic requirements we agreed on in Sprint 1, to define features 
+### The Process: formalise basic requirements from Sprint 1, to define features 
  * if you didn't manage to define your basic requirements in Sprint 1, don't worry; you can use this to catch-up.
  * use basic tools to sketch out your approach to requirements
  * define the stakeholders
