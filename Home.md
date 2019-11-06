@@ -16,6 +16,7 @@
   
 # Latest
 
+[Wed 6 Nov @ 2pm, The Shed: Workshop: Sprint 2: defining features](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshop:-Sprint-2:-Requirements,-Features-and-Investigations)
 [Tues 15 Oct @ 5pm, The Shed: Workshop: Ionic and Cordova Tools installation](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshops-2019)
 Requested by Show You Care Team 1: 
 How to set up your development environment for cross-platform mobile  
