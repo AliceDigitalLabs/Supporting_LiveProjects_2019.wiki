@@ -15,6 +15,8 @@ Resources:
 * [Wild Logging](https://github.com/aliceliveprojects/WildLoggingDBParent)
 * [User Story Example: Alice Creates a Template](https://github.com/CMDT/LiveProjectsTemplate/tree/master/documentation/wireframes/evolus_pencil/alice_template)
 * [User Story Example: Alice Creates a Template (Deployment)](https://alicedigitallabs.github.io/LiveProjectsTemplate/)
+* [Gaddum App](https://cmdt.github.io/gaddum/)
+* [Gaddum Features Board](https://trello.com/b/v8GnaF71/features)
 
 Here's the plan:
 
