@@ -12,7 +12,6 @@ Using basic tools to refine requirements and define features.
 
 This workshop will build on the [Big Hello](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshop:-DigitalLabs:-Big-Hello!), to help you define the set of features you will be working on. 
 
-
 Resources: 
 * [your_project.md](https://github.com/CMDT/LiveProjectsTemplate/blob/master/documentation/your_project.md#requirements-2)
 * [How-to Trello your Features](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Using-Trello-For-Project-Requirements,-Design-and-Estimate#features)
@@ -26,6 +25,8 @@ Resources:
 * [Gaddum App Downloads]()
 * [Gaddum App Demos](https://cmdt.github.io/gaddum/)
 * [Gaddum Features Board](https://trello.com/b/v8GnaF71/features)
+* [University And Me App](https://digitallabs.mmu.ac.uk/gm-higher-augmented-reality-for-animators/)
+* [University And Me Features Board](https://trello.com/b/SzzZE1HZ/ar-gmh-overview-board)
 
 Here's the plan:
 
