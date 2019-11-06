@@ -21,6 +21,8 @@ Resources:
 * [Wild Logging Features Board](https://trello.com/b/kt11GZlL/features)
 * [User Story Example: Alice Creates a Template](https://github.com/CMDT/LiveProjectsTemplate/tree/master/documentation/wireframes/evolus_pencil/alice_template)
 * [User Story Example: Alice Creates a Template (Deployment)](https://alicedigitallabs.github.io/LiveProjectsTemplate/)
+* [User Story in Action: Alice Creates at Template](https://vimeo.com/371336042) 
+* [User Story in Action: Alice Create a Project](https://vimeo.com/371336021))
 * [Gaddum App Downloads]()
 * [Gaddum App Demos](https://cmdt.github.io/gaddum/)
 * [Gaddum Features Board](https://trello.com/b/v8GnaF71/features)
