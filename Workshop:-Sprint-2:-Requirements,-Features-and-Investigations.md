@@ -21,12 +21,20 @@ Resources:
 * [User Story Example: Alice Creates a Template](https://github.com/CMDT/LiveProjectsTemplate/tree/master/documentation/wireframes/evolus_pencil/alice_template)
 * [User Story Example: Alice Creates a Template (Deployment)](https://alicedigitallabs.github.io/LiveProjectsTemplate/)
 * [User Story in Action: Alice Creates at Template](https://vimeo.com/371336042) 
-* [User Story in Action: Alice Create a Project](https://vimeo.com/371336021)
-* [Gaddum App Downloads]()
+* [User Story in Action: Alice Creates a Project](https://vimeo.com/371336021)
+* Gaddum App Downloads: [iOS](https://install.appcenter.ms/orgs/team-1x3u/apps/gaddum-mood-music-1/distribution_groups/gaddum%20testers), [Android](https://install.appcenter.ms/orgs/team-1x3u/apps/gaddum-mood-music/distribution_groups/gaddum%20testers)
 * [Gaddum App Demos](https://cmdt.github.io/gaddum/)
 * [Gaddum Features Board](https://trello.com/b/v8GnaF71/features)
 * [University And Me App](https://digitallabs.mmu.ac.uk/gm-higher-augmented-reality-for-animators/)
 * [University And Me Features Board](https://trello.com/b/SzzZE1HZ/ar-gmh-overview-board)
+
+Tools:
+
+* [Evolus Pencil 3.0.4](https://www.techworld.com/download/developer-programming/pencil-304-3329800/?linkid=172632#downloadLinks)
+* [Evolus Pencil: Android Stencils](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Additional-Tools-from-Github#installing-stencils-for-android-lollipop)
+* [Evolus Pencil: Prototype Exporter](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Additional-Tools-from-Github#exporting-as-a-webpage)
+* [Scrum For Trello](http://scrumfortrello.com/)
+* [Gantt Chart for Trello (requires free account)](https://blog.gantt-chart.com/how-to-create-a-gantt-chart-for-trello-f3a8c96a610a)
 
 Here's the plan:
 
