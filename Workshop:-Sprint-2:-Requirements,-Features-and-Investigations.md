@@ -6,15 +6,20 @@
 
 ## Here's a rough guide to what we'll be doing:
 
-### The goal: Using basic tools to refine requirements and define features.
+### The Goal: Sprint 2 Delivery: The Features Board
+
+Using basic tools to refine requirements and define features.
 
 This workshop will build on the [Big Hello](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshop:-DigitalLabs:-Big-Hello!), to help you define the set of features you will be working on. 
 
+
 Resources: 
 * [your_project.md](https://github.com/CMDT/LiveProjectsTemplate/blob/master/documentation/your_project.md#requirements-2)
+* [How-to Trello your Features](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Using-Trello-For-Project-Requirements,-Design-and-Estimate#features)
 * [Wild Logging](https://github.com/aliceliveprojects/WildLoggingDBParent)
 * [User Story Example: Alice Creates a Template](https://github.com/CMDT/LiveProjectsTemplate/tree/master/documentation/wireframes/evolus_pencil/alice_template)
 * [User Story Example: Alice Creates a Template (Deployment)](https://alicedigitallabs.github.io/LiveProjectsTemplate/)
+* [Wild Logging Features Board](https://trello.com/b/kt11GZlL/features)
 * [Gaddum App Downloads]()
 * [Gaddum App Demos](https://cmdt.github.io/gaddum/)
 * [Gaddum Features Board](https://trello.com/b/v8GnaF71/features)
