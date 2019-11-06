@@ -16,6 +16,7 @@ This workshop will build on the [Big Hello](https://github.com/AliceDigitalLabs/
 Resources: 
 * [your_project.md](https://github.com/CMDT/LiveProjectsTemplate/blob/master/documentation/your_project.md#requirements-2)
 * [How-to Trello your Features](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Using-Trello-For-Project-Requirements,-Design-and-Estimate#features)
+* [Wild Logging Demo](https://aliceliveprojects.github.io/WildLoggingAndAdmin/home)
 * [Wild Logging](https://github.com/aliceliveprojects/WildLoggingDBParent)
 * [User Story Example: Alice Creates a Template](https://github.com/CMDT/LiveProjectsTemplate/tree/master/documentation/wireframes/evolus_pencil/alice_template)
 * [User Story Example: Alice Creates a Template (Deployment)](https://alicedigitallabs.github.io/LiveProjectsTemplate/)
