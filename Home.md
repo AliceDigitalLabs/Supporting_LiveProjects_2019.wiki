@@ -16,8 +16,9 @@
   
 # Latest
 
-[Wed 13 Nov @ 2pm, The Shed: Workshop: Sprint 2: TAKE 2: defining features](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshop:-Sprint-2:-Requirements,-Features-and-Investigations)  
+**[Wed 13 Nov @ 2pm, The Shed: Workshop: Sprint 2: TAKE 2: defining features](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshop:-Sprint-2:-Requirements,-Features-and-Investigations)**  
 Another chance to find out how the Features board can bring a your ideas together, ready for design. Take a look at the products DigitalLabs has put together using this method, and start work on your own, with a friendly elephant there to help you.
+**Friday 15 November (Or sometime over the weekend, we're really not that fussy)** Sprint 2 Delivery: Your completed Features Board!
 
 ------------
 
