@@ -1,4 +1,4 @@
-# 2pm to 5pm in [The Shed](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/The-Shed) Main Room
+# 2pm to 5pm
 
 (See the [schedule](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshops-2019))
 
