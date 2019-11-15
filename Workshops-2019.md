@@ -25,9 +25,8 @@ Each workshop has a main topic: we'll introduce it, point in the direction of th
 | Workshop: Ionic and Cordova Tools installation | How to set up your development environment for cross-platform mobile. More [here](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshop:-Mobile-Applications:-Ionic-and-Cordova)| Tues 5pm, 15 Oct, 19 |
 | Workshop: DigitalLabs: Big Hello!            | A look at the plan, before we start your engines... More [here](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshop:-DigitalLabs:-Big-Hello!)  | Wed 2pm, 16 Oct, 19 |
 | Workshop: Sprint 2: defining features | A look at using basic tools to focus on the features of your development. More [here](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshop:-Sprint-2:-Requirements,-Features-and-Investigations)  | Wed 2pm, 6 Nov, 19 |
-| Workshop: Sprint 2: defining features: take 2 | Another look at using basic tools to focus on the features of your development. More [here](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshop:-Sprint-2:-Requirements,-Features-and-Investigations)  | Wed 2pm, 13 Nov, 19  **NOTE! Now in C2.05** |
-
-
+| Workshop: Take 2: Sprint 2: defining features | Another look at using basic tools to focus on the features of your development. More [here](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshop:-Sprint-2:-Requirements,-Features-and-Investigations)  | Wed 2pm, 13 Nov, 19  **NOTE! Now in C2.05** |
+| Workshop: **Take 3:** Sprint 2: defining features | Worried about your Features board? Here's another look at it! More [here](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshop:-Sprint-2:-Requirements,-Features-and-Investigations)  | Wed 2pm, 20 Nov, 19 |
 
 
 
