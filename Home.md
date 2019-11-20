@@ -1,7 +1,4 @@
 # Latest
-1. **Friday 15 November (Or sometime over the weekend, we're really not that fussy)**  
-Sprint 2 [Delivery](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Making-a-delivery): Your [Features Board](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Using-Trello-For-Project-Requirements%2C-Design-and-Estimate#features)!
-
 1. **[Wed 20 Nov @ 2pm, The Shed : Workshop: Sprint 2: TAKE 3: defining features](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshop:-Sprint-2:-Requirements,-Features-and-Investigations)**  
 A final chance to find out how the Features board can bring a your ideas together, ready for design. Take a look at the products DigitalLabs has put together using this method, and start work on your own, with a friendly elephant there to help you.  
 
@@ -23,9 +20,7 @@ A final chance to find out how the Features board can bring a your ideas togethe
 * Need to see Alice's Organisations? [Right Here](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Alice's-Live-Project-Organisations)
 
 ---------------------------------
-  
-
-
+ 
 # DigitalLabs Live Projects 
 This is where to come to if you have a project problem, or you need some information.  
 
