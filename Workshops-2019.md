@@ -27,7 +27,7 @@ Each workshop has a main topic: we'll introduce it, point in the direction of th
 | Workshop: Sprint 2: defining features | A look at using basic tools to focus on the features of your development. More [here](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshop:-Sprint-2:-Requirements,-Features-and-Investigations)  | Wed 2pm, 6 Nov, 19 |
 | Workshop: Take 2: Sprint 2: defining features | Another look at using basic tools to focus on the features of your development. More [here](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshop:-Sprint-2:-Requirements,-Features-and-Investigations)  | Wed 2pm, 13 Nov, 19  **NOTE! Now in C2.05** |
 | Workshop: **Take 3:** Sprint 2: defining features | Worried about your Features board? Here's another look at it! More [here](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshop:-Sprint-2:-Requirements,-Features-and-Investigations)  | Wed 2pm, 20 Nov, 19 |
-
+| Workshop: **Take 4:** Sprint 2: defining features | Worried about your Features board? Here's another look at it! More [here](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshop:-Sprint-2:-Requirements,-Features-and-Investigations)  | Wed 2pm, 27 Nov, 19 |
 
 
 
