@@ -28,6 +28,8 @@ Each workshop has a main topic: we'll introduce it, point in the direction of th
 | Workshop: Take 2: Sprint 2: defining features | Another look at using basic tools to focus on the features of your development. More [here](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshop:-Sprint-2:-Requirements,-Features-and-Investigations)  | Wed 2pm, 13 Nov, 19  **NOTE! Now in C2.05** |
 | Workshop: **Take 3:** Sprint 2: defining features | Worried about your Features board? Here's another look at it! More [here](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshop:-Sprint-2:-Requirements,-Features-and-Investigations)  | Wed 2pm, 20 Nov, 19 |
 | Workshop: **Take 4:** Sprint 2: defining features | Worried about your Features board? Here's another look at it! More [here](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshop:-Sprint-2:-Requirements,-Features-and-Investigations)  | Wed 2pm, 27 Nov, 19 |
+| Workshop: Welcome To Sprint 4: Components and Tasks | This is the final design sprint. By the end of it, you should have a defined of Tasks which your team will perform to construct your product. This workshop helps you use your Investigations and Features boards to get there.  | Wed 2pm, 4 Dec, 19 |
+| Workshop: Databases, APIs, Authentication | Some teams need to build secure web services. This workshop shows you how. | Wed 2pm, 11 Dec, 19 |
 
 
 
