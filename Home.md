@@ -1,6 +1,8 @@
-# Latest
-1. **[Wed 27 Nov @ 2pm, The Shed : Workshop: Sprint 2: TAKE 4: defining features](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshop:-Sprint-2:-Requirements,-Features-and-Investigations)**  
-A final, final, *final* chance to find out how the Features board can bring a your ideas together, ready for design. Take a look at the products DigitalLabs has put together using this method, and start work on your own, with a friendly elephant there to help you.  
+# Latest:
+
+1. Delivery! Sprint 3 Please :-)
+1. **[Wed 4 Dec @ 2pm, The Shed : Workshop: Sprint 4: The final design sprint](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshops-2019)**  
+This is the final design sprint. By the end of it, you should have a defined of Tasks which your team will perform to construct your product. This workshop helps you use your Investigations and Features boards to get there. 
 
 ------------
 
