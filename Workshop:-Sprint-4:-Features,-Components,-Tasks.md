@@ -88,7 +88,7 @@ Link the components to the Features they implement.
 
 1. You will create a set of tasks 
 1. Each task represents a job which must be done.
-1. jobs include
+1. jobs include:
  * design activities
  * construction of components
  * delivery activities
