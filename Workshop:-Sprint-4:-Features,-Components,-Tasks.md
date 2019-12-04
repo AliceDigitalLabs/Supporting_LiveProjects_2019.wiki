@@ -10,31 +10,28 @@
 
 Using the completed Features board to define the tasks to implement the project.
 
-This workshop will build on the [Big Hello](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshop:-Sprint-2:-Requirements,-Features-and-Investigations), to help you define a set of sprints will be working on. 
+This workshop will build on the [Workshop: Sprint 2 - All Takes](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshop:-Sprint-2:-Requirements,-Features-and-Investigations), to help you define a set of sprints will be working on. 
 
 #### Resources: 
+##### How Tos:
 * [your_project.md](https://github.com/CMDT/LiveProjectsTemplate/blob/master/documentation/your_project.md#requirements-2)
-* [How-to Trello your Features](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Using-Trello-For-Project-Requirements,-Design-and-Estimate#features)
-* [Wild Logging Demo](https://aliceliveprojects.github.io/WildLoggingAndAdmin/home)
-* [Wild Logging User Stories](https://trello.com/b/NE72yJ87/userstories)
-* [Wild Logging Features Board](https://trello.com/b/kt11GZlL/features)
-* [User Story Example: Alice Creates a Template](https://github.com/CMDT/LiveProjectsTemplate/tree/master/documentation/wireframes/evolus_pencil/alice_template)
-* [User Story Example: Alice Creates a Template (Deployment)](https://alicedigitallabs.github.io/LiveProjectsTemplate/)
-* [User Story in Action: Alice Creates at Template](https://vimeo.com/371336042) 
-* [User Story in Action: Alice Creates a Project](https://vimeo.com/371336021)
-* Gaddum App Downloads: [iOS](https://install.appcenter.ms/orgs/team-1x3u/apps/gaddum-mood-music-1/distribution_groups/gaddum%20testers), [Android](https://install.appcenter.ms/orgs/team-1x3u/apps/gaddum-mood-music/distribution_groups/gaddum%20testers)
-* [Gaddum App Demos](https://cmdt.github.io/gaddum/)
-* [Gaddum Features Board](https://trello.com/b/v8GnaF71/features)
-* [University And Me App](https://digitallabs.mmu.ac.uk/gm-higher-augmented-reality-for-animators/)
-* [University And Me Features Board](https://trello.com/b/SzzZE1HZ/ar-gmh-overview-board)
+* [How-to Trello your Features](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Using-Trello-For-Project-Requirements,-Design-and-Estimate)
+
+##### Real Student Project
+* [Time-Series Data Capture](https://github.com/aliceliveprojects/TimeSeriesDataCapture)
+* [Time-Series DataCapture Demo](https://alicetimeseriesdatacapturespwa.herokuapp.com/#/view?runs=01GHONCGXLG4GE3FZ53FF35QJQGEBF434V&columns=01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:Avon%20and%20Somerset%20Constabulary;%20Possession%20of%20weapons&viewVector=%7B%22k%22:0.86,%22x%22:-93.64,%22y%22:98.15%7D&offsetVector=%7B%22x%22:0,%22y%22:0%7D&activeColumn=01GHONCGXLG4GE3FZ53FF35QJQGEBF434V%2BAvon%20and%20Somerset%20Constabulary;%20Possession%20of%20weapons) (best viewed in FireFox)
+* [Time-Series Data Capture, on GitHub](https://github.com/aliceliveprojects/TimeSeriesDataCapture)
+* [Time-Series Data Capture, wireframes](https://cmdt.github.io/TimeSeriesDataCapture/wireframes/#/page/start)
+* [Time-Series Data Capture, Trello](https://trello.com/timeseriesdatacapture)
+* [Time-Series Data Capture, Plan](https://trello.com/b/DHWcAWHS/plan)
+* [TimeSeries Data Capture, Yusof's Diary](https://digitallabs.mmu.ac.uk/team/yusofs-diary/)
+
+##### The Plan Template
+You can find it [here](https://trello.com/b/ubcinKBk/template-tasks)
 
 #### Tools:
 
-* [Evolus Pencil 3.0.4](https://www.techworld.com/download/developer-programming/pencil-304-3329800/?linkid=172632#downloadLinks)
-* [Evolus Pencil: Android Stencils](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Additional-Tools-from-Github#installing-stencils-for-android-lollipop)
-* [Evolus Pencil: Prototype Exporter](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Additional-Tools-from-Github#exporting-as-a-webpage)
-* [Scrum For Trello](http://scrumfortrello.com/)
-* [Gantt Chart for Trello (requires free account)](https://blog.gantt-chart.com/how-to-create-a-gantt-chart-for-trello-f3a8c96a610a)
+* [Scrum For Trello](https://trello.com/c/dZGIL78J/11-scrum-for-trello)
 
 Here's the plan:
 
