@@ -124,7 +124,7 @@ Link the components to the Features they implement.
 
 
 #### The Exercise
-After a demo, plan the rest of Sprint 4 using the Tasks board.  
+After a demo, plan the rest of Sprint 4 using your copy of the [Template Tasks](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshop:-Sprint-4:-Features,-Components,-Tasks#the-plan-template) board.  
 
 #### The Delivery
  * what to deliver at the end of Sprint 4: A populated Tasks Board
