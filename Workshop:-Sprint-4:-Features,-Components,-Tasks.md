@@ -34,6 +34,7 @@ You can find it [here](https://trello.com/b/ubcinKBk/template-tasks)
 #### Tools:
 
 * [Scrum For Trello](https://trello.com/c/dZGIL78J/11-scrum-for-trello)
+* Your copy of the [Effort Commitment Spreadsheet](https://github.com/CMDT/LiveProjectsTemplate/blob/master/documentation/budget)
 
 #### Background
 
