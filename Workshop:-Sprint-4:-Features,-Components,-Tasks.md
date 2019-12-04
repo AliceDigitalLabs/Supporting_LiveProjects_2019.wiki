@@ -58,12 +58,12 @@ You can find it [here](https://trello.com/b/ubcinKBk/template-tasks)
 
 Your product is now fully described in terms of UI, abstract features, protocols and data.
 
-##### This Sprint's Aim
+#### This Sprint's Aim
 Create a set of tasks which, when followed in order, implement the Features defined.
 
-##### How
+#### How
 
-###### Part 1: Component Definition
+##### Part 1: Component Definition
 
 You'll find it REALLY helpful to use the Design board to define components which implement the Features, using your chosen technologies (e.g. AngularJS, NodeJS, Ionic, Cordova). 
 
@@ -82,7 +82,7 @@ Example component types:
 
 Link the components to the Features they implement. 
 
-###### Part 2: Planning
+##### Part 2: Planning
 
 1. You will create a set of tasks 
 1. Each task represents a job which must be done.
@@ -101,7 +101,7 @@ Link the components to the Features they implement.
  * exceeded the effort? Either negotiate more effort from within the team, or push the task to the next sprint.
  * run out of sprints? Either negotiate more effort from within the team, or push tasks Out of Scope. (remove features).  
 
-###### Part 3: Execution
+##### Part 3: Execution
 
 1. Begin the sprint by assigning tasks to team members
 1. When you assign a task ensure you're confident you can do it in the estimated time. If not, discuss with your team and make the necessary changes.
@@ -110,7 +110,7 @@ Link the components to the Features they implement.
 1. When you complete the task, use https://trello.com/c/dZGIL78J/11-scrum-for-trello to honestly state how long it actually took. 
 1. When you complete a sprint, get together to re-plan the next one.
 
-###### Part 4: Re-planning
+##### Part 4: Re-planning
 
 1. When a sprint has been completed, take the tasks which are incomplete and move them into the next sprint.
 1. Re-plan how this will effect the next sprints.
@@ -118,7 +118,7 @@ Link the components to the Features they implement.
  * Add more effort commitment to do the tasks?
  * Move tasks to Out Of Scope?
 
-###### The Delivery
+#### The Delivery
  * what to deliver at the end of Sprint 4: A populated Tasks Board
  * the benefits
 
