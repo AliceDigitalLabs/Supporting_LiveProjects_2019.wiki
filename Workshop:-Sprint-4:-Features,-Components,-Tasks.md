@@ -93,6 +93,8 @@ Link the components to the Features they implement.
  * anything else which is done by the team on the project
 1. If a task implements a component, link to its definition in the Design board.
 1. Each task has effort associated (in hours)
+1. No Task should be more than 3 hours long.
+1. If multiple people work on the task together, then assign the combined effort.
 1. For each sprint, you will work out how much effort you can collectively apply. See https://trello.com/c/Vpm0bS7l/2-effort-available-per-sprint
 1. Define tasks for each sprint.
 1. Use https://trello.com/c/dZGIL78J/11-scrum-for-trello to assign effort to each task.
@@ -117,6 +119,10 @@ Link the components to the Features they implement.
 1. Discuss the progress within the team:
  * Add more effort commitment to do the tasks?
  * Move tasks to Out Of Scope?
+
+
+#### The Exercise
+After a demo, plan the rest of Sprint 4 using the Tasks board.  
 
 #### The Delivery
  * what to deliver at the end of Sprint 4: A populated Tasks Board
