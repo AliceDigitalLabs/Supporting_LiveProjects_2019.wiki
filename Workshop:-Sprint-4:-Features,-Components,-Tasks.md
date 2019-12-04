@@ -33,28 +33,92 @@ You can find it [here](https://trello.com/b/ubcinKBk/template-tasks)
 
 * [Scrum For Trello](https://trello.com/c/dZGIL78J/11-scrum-for-trello)
 
-Here's the plan:
+#### Background
 
-### The Process: formalise basic requirements from Sprint 1, to define features 
- * if you didn't manage to define your basic requirements in Sprint 1, don't worry; you can use this to catch-up.
- * use basic tools to sketch out your approach to requirements
- * define the stakeholders
- * refine the basic requirements
- * sketch out features based on requirements
- * write user stories to illustrate the use of features
- * refine features, using the user stories
- * estimate the amount of effort allocated to each feature
- * delivery
-### The Tools - how we use the most basic tools to focus on the job in hand 
- * whiteboarding - brainstorm, draw, record
- * sketching with actual paper - outline features as they will be used
- * use Trello for user stories - define goals for your stakeholders to use the features
- * use the budget to shape expectations - always have in mind the resources available
- * use investigations to inform your decisions - prove your understanding and deal with unknowns
- * use Evolus Pencil to refine - illustrate user stories realistically
- * use Evolus Pencil to present - let your team understand what will be implemented 
- * use GitHub pages to publish your presentation
-### The Delivery
- * what to deliver at the end of Sprint 2
+##### You have the following boards in your Teams, already:
+
+1. Overview
+1. Discussions
+1. Investigations
+1. User Stories
+1. Features
+1. Design
+
+##### You will have done this already:
+
+1. Assigned roles to members of your team
+1. Used tools to understand how much effort your team is capable of providing.
+1. Used the Overview board to record the location of all the essential information in your project - like the Brief
+1. Used the Discussions board to agree on the basic requirements you will be addressing from the Brief.
+1. Used the Investigations board to record any investigations into the technologies you will be using.
+1. Used the UserStories board, paper and pencil, and finally [Evolus Pencil](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshop:-Sprint-2:-Requirements,-Features-and-Investigations#tools) to create a UI.
+1. Used the Features board to describe your product from the UI inward.
+
+##### And Now...
+
+Your product is now fully described in terms of UI, abstract features, protocols and data.
+
+##### This Sprint's Aim
+Create a set of tasks which, when followed in order, implement the Features defined.
+
+##### How
+
+###### Part 1: Component Definition
+
+You'll find it REALLY helpful to use the Design board to define components which implement the Features, using your chosen technologies (e.g. AngularJS, NodeJS, Ionic, Cordova). 
+
+Example component types:
+
+* UI component
+* View (HTML)
+* Controller (AngularJS / Ionic)
+* Service (AngularJS / Ionic)
+* Module (AngularJS / Ionic)
+* Endpoint (Node)
+* Interface definition (YAML)
+* Database defintion (SQL)
+* Service (Node)
+* Process / Function (Python)
+
+Link the components to the Features they implement. 
+
+###### Part 2: Planning
+
+1. You will create a set of tasks 
+1. Each task represents a job which must be done.
+1. jobs include
+ * design activities
+ * construction of components
+ * delivery activities
+ * anything else which is done by the team on the project
+1. If a task implements a component, link to its definition in the Design board.
+1. Each task has effort associated (in hours)
+1. For each sprint, you will work out how much effort you can collectively apply. See https://trello.com/c/Vpm0bS7l/2-effort-available-per-sprint
+1. Define tasks for each sprint.
+1. Use https://trello.com/c/dZGIL78J/11-scrum-for-trello to assign effort to each task.
+1. Assign tasks which implement the core features of your project first.
+1. Ensure you don't exceed the total effort for the sprint.
+ * exceeded the effort? Either negotiate more effort from within the team, or push the task to the next sprint.
+ * run out of sprints? Either negotiate more effort from within the team, or push tasks Out of Scope. (remove features).  
+
+###### Part 3: Execution
+
+1. Begin the sprint by assigning tasks to team members
+1. When you assign a task ensure you're confident you can do it in the estimated time. If not, discuss with your team and make the necessary changes.
+1. When you start the task, move it into the Pending list
+1. When you're doing the task, add notes to it in the discussion
+1. When you complete the task, use https://trello.com/c/dZGIL78J/11-scrum-for-trello to honestly state how long it actually took. 
+1. When you complete a sprint, get together to re-plan the next one.
+
+###### Part 4: Re-planning
+
+1. When a sprint has been completed, take the tasks which are incomplete and move them into the next sprint.
+1. Re-plan how this will effect the next sprints.
+1. Discuss the progress within the team:
+ * Add more effort commitment to do the tasks?
+ * Move tasks to Out Of Scope?
+
+###### The Delivery
+ * what to deliver at the end of Sprint 4: A populated Tasks Board
  * the benefits
 
