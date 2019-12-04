@@ -1,7 +1,7 @@
 # Latest:
 
 
-1. **[Wed 4 Dec @ 2pm, The Shed : Workshop: Sprint 4: The final design sprint](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshops-2019)**  
+1. **[Wed 4 Dec @ 2pm, The Shed : Workshop: Sprint 4: Workshop: Sprint 4: Features, Components, Tasks](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshops-2019)**  
 This is the final design sprint. By the end of it, you should have defined a set of Tasks which your team will perform to construct your product. This workshop helps you use your Investigations and Features boards to get there. 
 
 ------------
