@@ -15,7 +15,7 @@ This workshop will build on the [Workshop: Sprint 2 - All Takes](https://github.
 #### Resources: 
 ##### How Tos:
 * [your_project.md](https://github.com/CMDT/LiveProjectsTemplate/blob/master/documentation/your_project.md#requirements-2)
-* [How-to Trello your Features](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Using-Trello-For-Project-Requirements,-Design-and-Estimate)
+* [How-to Trello](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Using-Trello-For-Project-Requirements,-Design-and-Estimate)
 
 ##### Real Student Project
 * [Time-Series Data Capture](https://github.com/aliceliveprojects/TimeSeriesDataCapture)
