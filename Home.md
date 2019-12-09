@@ -1,8 +1,16 @@
 # Latest:
 
 
-1. **[Wed 4 Dec @ 2pm, The Shed : Workshop: Sprint 4: Features, Components, Tasks](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshops-2019)**  
-This is the final design sprint. By the end of it, you should have defined a set of Tasks which your team will perform to construct your product. This workshop helps you use your Investigations and Features boards to get there. 
+1. **[Wed 9 Dec @ 2pm, The Shed : Workshop: Sprint 4: Databases, APIs, Authentication](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshops-2019)**  
+This workshop takes you through the process of setting-up a RESTful service. You will learn of the tools required to: 
+
+1. create and deploy a Postgres DB on Heroku
+1. define a RESTful interface, and export a YAML file
+1. create a skeleton RESTful service using YAML and Swagger tools
+1. hook-up your RESTful endpoints to your database
+1. secure your API using Auth0
+
+Finally, we'll show you the location of all the sample code and documentation to follow to do all this, using our now famous* WildLogging system.
 
 ------------
 
@@ -35,3 +43,4 @@ DigitalLabs are your client: we are exactly the same as the other Live Project c
 
 
 
+* if you're a pink elephant.
