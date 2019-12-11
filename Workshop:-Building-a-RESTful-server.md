@@ -28,6 +28,8 @@ This article will take you through:
 1. [GitHub Desktop](https://desktop.github.com/)
 1. [MS Visual Studio Code](https://code.visualstudio.com/)
 1. [Omni DB](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Additional-Tools-from-Github#omnidb)
+1. [Postgresql](https://www.postgresql.org/download/)
+1. [OpenApi-GUI](https://mikeralphson.github.io/openapi-gui/)
 
 **Tasks**
 1. Use [this how-to](https://github.com/aliceliveprojects/WildLoggingDBParent) as a basis for your own API service.
