@@ -22,7 +22,7 @@ This article will take you through:
 **Prerequisites:**   
 
 **Reading:**
-1. Backgrounder: [No-code RESTful services](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshop:-No-code-RESTful-data-services)
+1. Backgrounder: No-code RESTful services: [pdf](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/blob/master/resources/digitallabs_mmu_prof_dev_tools_2ext.pdf), [pptx](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/blob/master/resources/digitallabs_mmu_prof_dev_tools_2ext.pptx)
 1. Backgrounder: [How we re-implemented the UrbanWild Back-end](https://github.com/aliceliveprojects/WildLoggingDBParent)
 
 **Installed:**
