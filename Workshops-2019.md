@@ -30,6 +30,9 @@ Each workshop has a main topic: we'll introduce it, point in the direction of th
 | Workshop: **Take 4:** Sprint 2: defining features | Worried about your Features board? Here's another look at it! More [here](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshop:-Sprint-2:-Requirements,-Features-and-Investigations)  | Wed 2pm, 27 Nov, 19 |
 | Workshop: Welcome To Sprint 4: Components and Tasks | This is the final design sprint. By the end of it, you should have a defined of Tasks which your team will perform to construct your product. This workshop helps you use your Investigations and Features boards to get there. More [here](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshop:-Sprint-4:-Features,-Components,-Tasks)  | Wed 2pm, 4 Dec, 19 |
 | Workshop: Databases, APIs, Authentication: PART I | Some teams need to build secure web services. This workshop shows you how. More [here](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshop:-Databases,-APIs,-Authentication:-PART-I) | Wed 2pm, 11 Dec, 19 |
+| Workshop: Do you know your project? | With New Year resolutions, A chance to reboot your project..!  | Wed 2pm, 08 Jan, 20 |
+| Workshop: Databases, APIs, Authentication: PART I: **Take 2** | Some teams need to build secure web services. This workshop shows you how. More [here](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshop:-Databases,-APIs,-Authentication:-PART-I) | Wed 2pm, 15 Jan, 20 |
+
 
 
 
