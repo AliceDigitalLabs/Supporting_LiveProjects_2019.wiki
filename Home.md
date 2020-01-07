@@ -1,7 +1,9 @@
 # Latest:
 
 
-1. **[Wed 11 Dec @ 2pm, The Shed : Workshop: Sprint 4: Databases, APIs, Authentication: PART I](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshops-2019)**  
+1. **[Wed 8] Jan @ 2pm, The Shed : Workshop: Sprint 6/11: Do you know your project?](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshops-2019)  
+This workshop reboots your project. It's a chance to re-evaluate your decisions so far, and look at what can be done in the remaining time. Essential!
+1. **[Wed 15 Jan @ 2pm, The Shed : Workshop: Sprint 7/11: Databases, APIs, Authentication: PART I: TAKE 2] (https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshops-2019)**  
 This workshop takes you through the process of setting-up a RESTful service. You will learn of the tools required to: 
 
    1. create and deploy a Postgres DB on Heroku
