@@ -82,7 +82,7 @@ Here's the project timeline:
 On Trello, make a list in your Discussions board. Add a card for each discussion you are going to have. 
 Ask the question, and the make the comments you each need to, while you are discussing.
 
-Answer these questions - stick them in a Trello card, on your **discussions** board, so you can see them. [30](https://www.google.com/search?q=15+minute+timer)
+Answer these questions - stick them in a Trello card, on your **discussions** board, so you can see them. [30](https://www.google.com/search?q=30+minute+timer)
 
 1. **Do you know what technologies are required of your brief?**
    1. Mobile (IonicV1/Cordova)?
@@ -116,7 +116,7 @@ Answer these questions - stick them in a Trello card, on your **discussions** bo
 
 ### Where we're going
 #### Make a Plan
-Use your Tello Tasks board:
+Use your Tello Tasks board: [90](https://www.google.com/search?q=90+minute+timer)
 
 1. In your Tasks board, you will need:
    * Scrum For Trello installed. 
