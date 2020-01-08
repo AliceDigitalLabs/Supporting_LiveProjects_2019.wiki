@@ -72,8 +72,8 @@ Here's the project timeline:
 
 *Do you know how much effort is available to your team?* 
  
-* **Use the effort_committment spreadsheet to find:** [10](https://www.google.com/search?q=10+minute+timer)
-   1. How much *ACTUAL* effort has made 
+* **Use the effort_committment spreadsheet to find:** [15](https://www.google.com/search?q=15+minute+timer)
+   1. How much *ACTUAL* effort has been made 
    1. How much *ACTUAL* effort your team is prepared to commit
 
 ## What needs to be done
