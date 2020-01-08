@@ -5,57 +5,64 @@
 ## Here's a rough guide to what we'll be doing:
 
 ## Goals: Project Reboot. 
-We're starting off with a good look at where you are now, and where you want to be, with how much you're prepared to do. 
 
+We're starting off with a good look at:
+* where you are now
+* where you want to be
+* how much you're prepared to do.
 
+A lot depends on how you communicate: you need to know:
 
+* what needs to be done
+* who is doing what
+* in what order 
+* how long it's going to take.
 
-
-### How far we've got
-
+## Where we are now
 Here's the project timeline:
 
 ![timeline](https://github.com/CMDT/LiveProjectsTemplate/blob/master/documentation/project_plan.png)
 
+|Stage| Description|
+|-|-|
+|Brief| The first contact with the client |
+| Requirements 1 | Investigations into the technologies to be used. Discuss your understanding of the brief with the client.|
+|Requirements 2 | Investigations. Test code written. Small applications. Agree the requirements with the client |
+|Features 1 | Investigations inform design. Basic sketches of the system. User stories. Wireframes. Feature Descriptions|
+|Design 2| Investigations and Feature descriptions lead to basic component design. Tasks created to develop components and features. Tasks are estimated and planned.|
+|Implementation| Tasks are attempted by the team for each sprint. Re-evaluation at the end of a sprint. Unfinished tasks shifted to the next sprint, or changed. New estimates made.|
+|Feature Freeze and debugging|Work on stabilising the product|    
 
-#### At the end of Sprint 6 of 11 
+
+### At the end of Sprint 6 of 11 
 
 |Working Days| Used | Remaining|
 |-|-|-|
 ||60|50 
-
 
 |Resources (Minimum 5 hours week, per developer)|Total (Developer Hours)|Spent (Developer Hours) |Remaining (Developer Hours)|
 |-|-|-|-|
 |Team of 4| 440 | 240 | 200|
 |Team of 5| 550 | 300 | 250 |
 
-
-### Your Project
-*Do you and your client yet have an agreement about what you are going to do?* [10](https://www.google.com/search?q=10+minute+timer)
-
-* **What's the brief?**
-   1. You've been working for some time on the project; look at the brief with your added experience.
-   1. Take 10 minutes to look at the project brief, and the requirements agreed with your client.
-
-*Do you know how much effort is available to your team?* 
- 
-* **Use the effort_committment spreadsheet to find:** [10](https://www.google.com/search?q=10+minute+timer)
-   1. How much *ACTUAL* effort has been spent 
-   1. How much *ACTUAL* effort your team is prepared to commit
-
-### Where we are now
-
-*Everybody is pretty much in the same boat - want some proof? Here we go then...!*
-
-#### Team Confession
+#### Team Experiences
 * **Each team's Client Advocate and one other gets 2 minutes to share their experiences with the workshop.** [30](https://www.google.com/search?q=30+minute+timer)
    * Stand up, say hello, and let us know: [2](https://www.google.com/search?q=2+minute+timer) 
       1. How far you've got so far
       1. What's gone great
       1. What's gone badly
 
-#### Team Shuffle
+
+## Where we want to be
+
+*Do you and your client yet have an agreement about what you are going to do?* [10](https://www.google.com/search?q=10+minute+timer)
+
+* **What's the brief?**
+   1. You've been working for some time on the project; look at the brief with your added experience.
+   1. Take 10 minutes to look at the project brief, and the requirements agreed with your client.
+
+## What is in the tank
+
 *Is everyone in the team happy with what they are doing?*
 
 1. **Revisit Roles** [15](https://www.google.com/search?q=15+minute+timer)
@@ -63,7 +70,13 @@ Here's the project timeline:
    1. PM, Tech Lead, User Advocate, Client Advocate
    1. re-assign your roles if you need to
 
-#### Team Technical
+*Do you know how much effort is available to your team?* 
+ 
+* **Use the effort_committment spreadsheet to find:** [10](https://www.google.com/search?q=10+minute+timer)
+   1. How much *ACTUAL* effort has made 
+   1. How much *ACTUAL* effort your team is prepared to commit
+
+## What needs to be done
 *Now let's have a look at the project from a technical point of view.*   
 
 On Trello, make a list in your Discussions board. Add a card for each discussion you are going to have. 
@@ -72,59 +85,71 @@ Ask the question, and the make the comments you each need to, while you are disc
 Answer these questions - stick them in a Trello card, on your **discussions** board, so you can see them. [30](https://www.google.com/search?q=15+minute+timer)
 
 1. **Do you know what technologies are required of your brief?**
-   1. Mobile?
-   1. Web App?
-   1. Web Service?
-   1. Mixture?
+   1. Mobile (IonicV1/Cordova)?
+   1. Web App (AngularJS)?
+   1. Web Service (NodeJS)?
+   1. Mixture? - State which
 
 1. **Do you know who the end users are and what they are trying to accomplish?**
    1. state the main characters
    1. state the goals of these characters
 
-1. **Do you know what the main components of your system are?**
-    1. state the main components, 
-    1. state how they interact (diagrams are good. Paper and pencil - take a photo, stick it on the card)
-    
 1. **Do you have any user-facing components?**
    1. state the main user-facing components
+   1. state how the user interacts with them (diagrams are good. Paper and pencil - take a photo, stick it on the card)
+
+1. **Do you know what the main components of your system are?**
+    1. state the main components 
+    1. state how they interact (diagrams again!)
+    
+1. **Do you know the dependencies of your components?**
+    1. state the components with the most dependencies first
+
+1. **Do you have any components which could be developed at the same time?**
+    1. state components which can be developed at the same time
+
+1. **Do you have any uncertainties about how the technologies you have will be used to build the components?**
+    1. list the components you're not sure about, and why.
+
+1. **Do you have any uncertainties about how the components are going to interact?**
+    1. list the components you're not sure about, and why.
 
 ### Where we're going
+#### Make a Plan
+Use your Tello Tasks board:
 
-**Now, for the rest of the workshop, we'll be looking at what the Minimum Viable Product could be**    
+1. In your Tasks board, you will need:
+   * Scrum For Trello installed. 
+   * https://gantt-chart.com/ account for yourself. The free account expires in 30 days.
+1. You will need to use your effort_commitment spreadsheet to give yourselves an effort budget for each sprint
+1. Use your Tasks board, to assign each other tasks according to your abilities. Assign tasks in order of:
+   * resolving uncertainties 
+   * creating components
+1. Assign a person to each task.
+   * describe the task carefully, with the person assigned. 
+   * make sure the person understands what they have to do
+   * give an estimate for each task, in hours.
+1. Add each task to a Sprint. The effort for the sprint is totalled up for you by Scrum For Trello.
+1. Try to assign each other tasks which are independent of each other, which can be run in parallel.
+1. You can use the Gantt-chart tool, to position the tasks within a sprint, or to move it to another. 
+1. Don't go too far:
+   * You don't have to plan out your whole construction if you don't know enough yet about what you're doing.
+   * Make tasks to deal with your uncertainties first, then make other tasks when you have resolved them.
+   * It's OK to have your later sprints with no tasks, so long as you revisit them later when you know better what needs to be done.
 
-*The MVP is the product which you think you can get out with the time and resources you have.*
+#### Execute the Plan
 
-* **Can you describe how the end user interacts with the user-facing components to accomplish their goal?** 
-   1. Can you identify the MVP from these descriptions?
-   1. What UI design would be **most easy** to realise the MVP? 
-      1. Use UI flows and sketches 
-      1. Use *ONLY* UI components you *know* come with the tools you're using ([AngularJS](https://docs.angularjs.org/tutorial/step_00) / [Ionic1](https://ionicframework.com/docs/v1/getting-started/))
-   1. Write:
-      1. [User Stories](https://github.com/CMDT/LiveProjectsTemplate/tree/master/documentation/wireframes/evolus_pencil/alice_template)
-      1. Wireframes - prototype
+1. When you begin a task, put it in the Pending List
+1. When you're dong the task, add notes to the card to keep track of what you're doing.
+1. When you've completed a task, it in the Done List
+   * Use Scrum for Trello to add how many hours it ACTUALLY took.
 
-* **Are the user stories and wireframes useful?**
-   1. If you were designing / coding a feature, would you need to ask lots of questions before you knew how it was meant to work?
+#### Re-plan
 
-* **"Why am I designing, when there is so little time left? - Shouldn't I get stuck into code??"**
-   1. Designing is *still* about making mistakes and resolving them before you write code
-   1. Designing leads to a plan
-   1. Planning is the only way you can utilise everyone's effort
-   1. It doesn't have to take a long time. (What were you doing at the weekend?)
+At the end of the Sprint:
+1. Take all the unfinished tasks and put them in the next sprint
+1. Re-estimate the existing tasks if needed, with your greater experience
+1. Create tasks, if you need to. But estimate them as above.
 
-### Wrapping up
 
-*At the end of the workshop, things should be MUCH clearer to you than when you came in!*
 
-1. Does the description of your MVP fulfil the requirement of the brief?
-1. Can you identify what is possible to get done?
-   * Define Investigations to do
-1. If not, work on it until next time! Don't forget, you can always [come and see us](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Meetings).
-
-## Resources
-* [ProfDev unit handbook](https://moodle.mmu.ac.uk/mod/resource/view.php?id=1740885)
-* Install [Evolus Pencil](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Additional-Tools-from-Github#evolus-pencil) on a CMDT machine
-* [What those Trello boards are used for](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Using-Trello-For-Project-Requirements,-Design-and-Estimate)
-* [How we write user stories](https://github.com/CMDT/LiveProjectsTemplate/tree/master/documentation/wireframes/evolus_pencil/alice_template)
-* All The Prof Dev [Lab Content](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Prof-Dev-Labs-Content)
-* [Live Projects Template](https://github.com/CMDT/LiveProjectsTemplate)
