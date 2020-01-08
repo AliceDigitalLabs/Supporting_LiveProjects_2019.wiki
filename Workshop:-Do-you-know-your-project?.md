@@ -1,8 +1,8 @@
-# 5pm to 8pm in [The Shed](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/The-Shed) Main Room
+# 2pm to 5pm in [The Shed](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/The-Shed) Main Room
 
 (See the [schedule](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshops-2019))
 
-We're starting off with a good look at where you are now, and where you want to be, with how much you're prepared to do, thrown in. 
+## Goals: Project Reboot. We're starting off with a good look at where you are now, and where you want to be, with how much you're prepared to do. 
 
 **DON'T FORGET TO BRING A LAPTOP, IF YOU HAVE ONE!**
 
@@ -10,30 +10,44 @@ We're starting off with a good look at where you are now, and where you want to 
 
 ### How far we've got
 
+#### At the end of Sprint 6 of 11 
+
+|Working Days| Used | Remaining|
+|-|-|-|
+||60|50 
+
+
+|Resources (Minimum 5 hours week, per developer)|Total (Developer Hours)|Spent (Developer Hours) |Remaining (Developer Hours)|
+|-|-|-|-|
+|Team of 4| 440 | 240 | 200|
+|Team of 5| 550 | 300 | 250 |
+
+
+### Your Project
 *Do you and your client yet have an agreement about what you are going to do?* [10](https://www.google.com/search?q=10+minute+timer)
 
 * **What's the brief?**
    1. You've been working for some time on the project; look at the brief with your added experience.
-   1. Take 10 minutes to look at the project brief. 
+   1. Take 10 minutes to look at the project brief, and the requirements agreed with your client.
 
 *Do you know how much effort is available to your team?* 
  
-* **Fill-in the effort_committment spreadsheet to find:** [10](https://www.google.com/search?q=10+minute+timer)
-   1. How much effort has been spent
-   1. How much effort is left
-(if you are unsure, take a guess. But err on the side of caution; it's OK to put 'none'!)
+* **Use the effort_committment spreadsheet to find:** [10](https://www.google.com/search?q=10+minute+timer)
+   1. How much *ACTUAL* effort has been spent 
+   1. How much *ACTUAL* effort your team is prepared to commit
 
 ### Where we are now
 
 *Everybody is pretty much in the same boat - want some proof? Here we go then...!*
 
+#### Team Confession
 * **Each team's Client Advocate and one other gets 2 minutes to share their experiences with the workshop.** [30](https://www.google.com/search?q=30+minute+timer)
    * Stand up, say hello, and let us know: [2](https://www.google.com/search?q=2+minute+timer) 
       1. How far you've got so far
       1. What's gone great
       1. What's gone badly
 
-
+#### Team Shuffle
 *Is everyone in the team happy with what they are doing?*
 
 1. **Revisit Roles** [15](https://www.google.com/search?q=15+minute+timer)
@@ -41,7 +55,11 @@ We're starting off with a good look at where you are now, and where you want to 
    1. PM, Tech Lead, User Advocate, Client Advocate
    1. re-assign your roles if you need to
 
+#### Team Technical
 *Now let's have a look at the project from a technical point of view.*   
+
+On Trello, make a list in your Discussions board. Add a card for each discussion you are going to have. 
+Ask the question, and the make the comments you each need to, while you are discussing.
 
 Answer these questions - stick them in a Trello card, on your **discussions** board, so you can see them. [30](https://www.google.com/search?q=15+minute+timer)
 
