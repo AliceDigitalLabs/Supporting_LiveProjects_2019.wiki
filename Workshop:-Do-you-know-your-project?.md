@@ -13,6 +13,11 @@ We're starting off with a good look at where you are now, and where you want to 
 
 ### How far we've got
 
+Here's the project timeline:
+
+![timeline](https://github.com/CMDT/LiveProjectsTemplate/blob/master/documentation/project_plan.png)
+
+
 #### At the end of Sprint 6 of 11 
 
 |Working Days| Used | Remaining|
