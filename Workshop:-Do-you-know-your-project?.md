@@ -2,7 +2,8 @@
 
 (See the [schedule](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshops-2019))
 
-## Goals: Project Reboot. We're starting off with a good look at where you are now, and where you want to be, with how much you're prepared to do. 
+## Goals: Project Reboot. 
+We're starting off with a good look at where you are now, and where you want to be, with how much you're prepared to do. 
 
 **DON'T FORGET TO BRING A LAPTOP, IF YOU HAVE ONE!**
 
