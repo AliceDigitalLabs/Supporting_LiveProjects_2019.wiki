@@ -11,7 +11,7 @@ We're starting off with a good look at:
 * where you want to be
 * how much you're prepared to do.
 
-A lot depends on how you communicate: you need to know:
+A lot depends on how you communicate. We will help you deal with:
 
 * what needs to be done
 * who is doing what
