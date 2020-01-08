@@ -153,4 +153,32 @@ At the end of the Sprint:
 1. Create tasks, if you need to. But estimate them as above.
 
 
+## Resources
+
+### How Tos:
+* [your_project.md](https://github.com/CMDT/LiveProjectsTemplate/blob/master/documentation/your_project.md#requirements-2)
+* [How-to Trello](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Using-Trello-For-Project-Requirements,-Design-and-Estimate)
+* [Previous Workshops](https://github.com/AliceDigitalLabs/Supporting_LiveProjects_2019/wiki/Workshops-2019)
+
+### Real Student Project
+* [Time-Series Data Capture](https://github.com/aliceliveprojects/TimeSeriesDataCapture)
+* [Time-Series DataCapture Demo](https://alicetimeseriesdatacapturespwa.herokuapp.com/#/view?runs=01GHONCGXLG4GE3FZ53FF35QJQGEBF434V&columns=01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:Avon%20and%20Somerset%20Constabulary;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:Bedfordshire%20Police;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:Derbyshire%20Constabulary;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:Devon%20%26%20Cornwall%20Police;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:Dorset%20Police;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:Durham%20Constabulary;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:Dyfed-Powys%20Police;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:Essex%20Police;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:Gloucestershire%20Constabulary;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:Greater%20Manchester%20Police;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:Gwent%20Police;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:Hampshire%20Constabulary;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:Hertfordshire%20Constabulary;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:Humberside%20Police;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:Kent%20Police;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:Lancashire%20Constabulary;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:Leicestershire%20Police;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:Lincolnshire%20Police;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:Merseyside%20Police;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:Metropolitan%20Police%20Service;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:Norfolk%20Constabulary;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:North%20Wales%20Police;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:North%20Yorkshire%20Police;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:Northamptonshire%20Police;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:Northumbria%20Police;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:Nottinghamshire%20Police;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:Police%20Service%20of%20Northern%20Ireland;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:South%20Wales%20Police;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:South%20Yorkshire%20Police;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:Staffordshire%20Police;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:Suffolk%20Constabulary;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:Surrey%20Police;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:Sussex%20Police;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:Thames%20Valley%20Police;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:Warwickshire%20Police;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:West%20Mercia%20Police;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:West%20Midlands%20Police;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:West%20Yorkshire%20Police;%20Bicycle%20theft%2B01GHONCGXLG4GE3FZ53FF35QJQGEBF434V:Wiltshire%20Police;%20Bicycle%20theft&viewVector=%7B%22k%22:1.64,%22x%22:-584.99,%22y%22:-428.71%7D&offsetVector=%7B%22x%22:0,%22y%22:0%7D&activeColumn=01GHONCGXLG4GE3FZ53FF35QJQGEBF434V%2BAvon%20and%20Somerset%20Constabulary;%20Bicycle%20theft) (best viewed in FireFox)
+* [Time-Series Data Capture, on GitHub](https://github.com/aliceliveprojects/TimeSeriesDataCapture)
+* [Time-Series Data Capture, on Trello](https://trello.com/timeseriesdatacapture)
+* [Time-Series Data Capture, User Stories](https://trello.com/b/EJiJkmKH/user-stories)
+* [Time-Series Data Capture, wireframes](https://cmdt.github.io/TimeSeriesDataCapture/wireframes/#/page/start)
+* [Time-Series Data Capture, Features](https://trello.com/b/tjzCDXtb/features)
+* [Time-Series Data Capture, Plan](https://trello.com/b/DHWcAWHS/plan)
+* [TimeSeries Data Capture, Yusof's Diary](https://digitallabs.mmu.ac.uk/team/yusofs-diary/)
+
+### The Plan Template
+You can find it [here](https://trello.com/b/ubcinKBk/template-tasks)
+
+### Tools:
+
+* [Scrum For Trello](https://trello.com/c/dZGIL78J/11-scrum-for-trello)
+* Your copy of the [Effort Commitment Spreadsheet](https://github.com/CMDT/LiveProjectsTemplate/blob/master/documentation/budget)
+
+
+
 
