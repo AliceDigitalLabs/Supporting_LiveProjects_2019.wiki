@@ -137,6 +137,7 @@ Use your Tello Tasks board:
    * Make tasks to deal with your uncertainties first, then make other tasks when you have resolved them.
    * It's OK to have your later sprints with no tasks, so long as you revisit them later when you know better what needs to be done.
 
+### What's Next
 #### Execute the Plan
 
 1. When you begin a task, put it in the Pending List
