@@ -141,7 +141,7 @@ Use your Tello Tasks board: [90](https://www.google.com/search?q=90+minute+timer
 #### Execute the Plan
 
 1. When you begin a task, put it in the Pending List
-1. When you're dong the task, add notes to the card to keep track of what you're doing.
+1. When you're doing the task, add notes to the card to keep track of what you're doing.
 1. When you've completed a task, it in the Done List
    * Use Scrum for Trello to add how many hours it ACTUALLY took.
 
